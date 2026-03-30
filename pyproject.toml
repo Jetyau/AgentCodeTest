@@ -1,0 +1,12 @@
+[project]
+name = "python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "approvaltests>=17.4.1",
+    "coverage>=7.13.5",
+    "pytest>=9.0.2",
+    "pytest-approvaltests>=0.2.4",
+]
